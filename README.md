@@ -109,3 +109,9 @@ These skills help you write, refactor, and fix code.
   ```
   npx skills@latest add mattpocock/skills/obsidian-vault
   ```
+
+- **no-ai-slop** — Edit drafts into sharper, more human writing or detect AI-slop patterns, catching 20+ tells like throat-clearing openers, colon reveals, and importance puffery.
+
+  ```
+  npx skills@latest add petergyang/no-ai-slop
+  ```
